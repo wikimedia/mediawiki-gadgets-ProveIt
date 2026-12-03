@@ -51,7 +51,7 @@
 	"proveit-archive-button": "Arquivo",
 	"proveit-archive-tooltip": "Obtén o enderezo URL arquivado máis recente de Wayback Machine",
 	"proveit-archive-fetching": "Recuperando...",
-	"proveit-archive-success": "Proba o enderezo URL arquivado antes de usalo: $1",
+	"proveit-archive-success": "Feito! Lembra probar o enderezo URL arquivado antes de gardar.",
 	"proveit-archive-not-found": "Non se atopou ningún URL arquivado",
 	"proveit-archive-error": "Produciuse un erro ao acceder a Wayback Machine",
 	"proveit-today-button": "Hoxe",
